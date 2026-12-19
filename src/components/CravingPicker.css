@@ -1,0 +1,178 @@
+.cravings__arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.cravings__arrow-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-plum);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cravings__arrow-btn:hover {
+  border-color: var(--color-plum);
+}
+
+.cravings__track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  scrollbar-width: thin;
+}
+
+.craving-pill {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.craving-pill:hover {
+  border-color: var(--color-plum);
+}
+
+.craving-pill--active {
+  background-color: var(--color-plum);
+  border-color: var(--color-plum);
+  color: var(--color-white);
+}
+
+.craving-pill__dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.craving-pill__dot--red {
+  background-color: var(--color-red);
+}
+
+.craving-pill__dot--gold {
+  background-color: var(--color-gold);
+}
+
+.craving-pill__dot--green {
+  background-color: var(--color-green);
+}
+
+.craving-pill__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.craving-pill__title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.craving-pill__sub {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.craving-pill--active .craving-pill__sub {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.cravings__results {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 680px) {
+  .cravings__results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .cravings__results {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.craving-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+  align-items: start;
+}
+
+.craving-card__img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.craving-card__body {
+  min-width: 0;
+  flex: 1;
+}
+
+.craving-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.craving-card__cat {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.craving-card__title {
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+
+.craving-card__desc {
+  margin-top: 4px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.craving-card__footer {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.craving-card__price {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-plum);
+  font-variant-numeric: tabular-nums;
+}
+
+.craving-card__btn {
+  padding: 8px 14px;
+  font-size: 0.82rem;
+}

@@ -1,0 +1,26 @@
+.mobile-dock {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-border);
+  box-shadow: var(--shadow-dock);
+}
+
+.mobile-dock__btn {
+  width: 100%;
+  padding: 12px 16px;
+}
+
+@media (min-width: 768px) {
+  .mobile-dock {
+    display: none;
+  }
+}
+

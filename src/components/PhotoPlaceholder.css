@@ -1,0 +1,23 @@
+.photo-placeholder {
+  margin: 0;
+}
+
+.photo-placeholder__frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-soft-bg);
+}
+
+.photo-placeholder__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.photo-placeholder__caption {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+

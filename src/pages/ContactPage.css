@@ -1,0 +1,26 @@
+.contact-note {
+  margin-top: 28px;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-soft-bg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.contact-note__text {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.contact-note__text code {
+  font-size: 0.88rem;
+  background-color: var(--color-white);
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  color: var(--color-plum);
+}
+

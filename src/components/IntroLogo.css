@@ -1,0 +1,23 @@
+.intro {
+  position: fixed; inset: 0; z-index: 9999; background: var(--color-cream);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px;
+}
+.intro-mark { width: min(240px, 60vw); aspect-ratio: 1; transform-origin: top left; }
+.intro-name { width: min(300px, 75vw); transform-origin: top left; }
+.intro-name img { display: block; width: 100%; animation: intro-rise .7s .45s ease-out both; }
+.intro-pop { position: relative; width: 100%; height: 100%; animation: intro-pop .8s cubic-bezier(.34,1.56,.64,1) both; }
+.intro-pop img, .nav-logo-mark img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.intro-ring { animation: intro-spin 2s cubic-bezier(.65,0,.35,1) both; }
+
+@keyframes intro-pop  { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes intro-spin { to { transform: rotate(360deg); } }
+@keyframes intro-rise { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.nav-logo {
+  display: inline-flex; align-items: center; gap: 10px;
+  border-radius: 999px; padding: 4px 16px 4px 4px;
+}
+.nav-logo-mark { position: relative; width: 46px; height: 46px; flex: none; }
+.nav-logo-name { display: block; width: 120px; }
+.intro-playing .nav-logo > * { visibility: hidden; }
+.intro-playing body { overflow: hidden; }

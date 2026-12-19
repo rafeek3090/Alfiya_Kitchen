@@ -1,0 +1,431 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-plum);
+  color: var(--color-white);
+  min-height: calc(100svh - var(--nav-height) - var(--dock-height));
+  display: flex;
+  align-items: center;
+  padding-block: 28px 40px;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: calc(100svh - var(--nav-height));
+    padding-block: 44px 56px;
+  }
+}
+
+.hero :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+.hero__glow {
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(242, 179, 61, 0.2) 0%,
+    rgba(242, 179, 61, 0.05) 45%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.hero__layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--color-gold);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero__eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-gold);
+}
+
+.hero__title {
+  color: var(--color-white);
+  font-size: clamp(2.1rem, 8.2vw, 3.45rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.hero__title-line {
+  display: block;
+}
+
+.hero__subtitle {
+  margin-top: 16px;
+  font-size: 1.06rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 38ch;
+}
+
+.hero__actions {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero__actions .btn {
+  min-width: 148px;
+}
+
+.hero__controls {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero__nav-btn {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--color-white);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.hero__nav-btn:hover {
+  background-color: rgba(242, 179, 61, 0.22);
+  border-color: var(--color-gold);
+}
+
+.hero__dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hero__dot {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.hero__dot:hover {
+  border-color: var(--color-gold);
+  color: var(--color-white);
+}
+
+.hero__dot--active {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-text);
+}
+
+/* Interactive thali stage */
+.hero__stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.hero-callout {
+  width: 100%;
+  background-color: rgba(36, 20, 29, 0.48);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.hero-callout--top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+}
+
+.hero-callout__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hero-badge--sample {
+  background-color: rgba(242, 179, 61, 0.18);
+  color: var(--color-gold);
+  border: 1px solid rgba(242, 179, 61, 0.45);
+}
+
+.hero-badge--veg {
+  background-color: rgba(63, 122, 85, 0.35);
+  color: #B6ECC9;
+  border: 1px solid rgba(182, 236, 201, 0.4);
+}
+
+.hero-badge--non-veg {
+  background-color: rgba(212, 73, 58, 0.35);
+  color: #FFD0CA;
+  border: 1px solid rgba(255, 208, 202, 0.4);
+}
+
+.hero-callout__name {
+  color: var(--color-white);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.hero-callout__stats {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hero-callout__price,
+.hero-spice {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-callout__stat-label {
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.72);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.hero-callout__stat-value {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-spice__meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 24px;
+}
+
+/* Round Rotating Thali */
+.thali-wrap {
+  position: relative;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.thali-plate {
+  position: relative;
+  width: clamp(270px, 78vw, 370px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #FAF7F2 0%, #EFEAE0 62%, #DFD6C7 100%);
+  border: 6px solid #E5DEC9;
+  box-shadow:
+    0 22px 48px rgba(20, 6, 15, 0.45),
+    inset 0 2px 6px rgba(255, 255, 255, 0.8),
+    inset 0 -8px 18px rgba(107, 82, 58, 0.14);
+}
+
+.thali-plate__inner-rim {
+  position: absolute;
+  inset: 12px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(74, 23, 54, 0.16);
+  pointer-events: none;
+}
+
+.thali-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 24%;
+  height: 24%;
+  border-radius: 50%;
+  background-color: #DFD6C7;
+  padding: 4px;
+  box-shadow: inset 0 2px 5px rgba(36, 20, 29, 0.15);
+  pointer-events: none;
+}
+
+.thali-center__roti {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #F4D89A 0%, #E4B966 85%);
+  border: 2px solid #FAF8F5;
+}
+
+.thali-center__spot {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(107, 58, 36, 0.55);
+}
+
+.thali-center__spot--1 {
+  width: 14%;
+  height: 14%;
+  top: 28%;
+  left: 30%;
+}
+
+.thali-center__spot--2 {
+  width: 11%;
+  height: 11%;
+  top: 52%;
+  left: 58%;
+}
+
+.thali-center__spot--3 {
+  width: 13%;
+  height: 13%;
+  top: 62%;
+  left: 34%;
+}
+
+.thali-slot {
+  position: absolute;
+  width: 25.5%;
+  height: 25.5%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.thali-slot--active {
+  z-index: 12;
+}
+
+.thali-bowl {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 50%;
+  border: 4px solid #FAF8F5;
+  background-color: var(--color-plum-dark);
+  box-shadow: 0 6px 14px rgba(36, 20, 29, 0.24);
+  cursor: pointer;
+  overflow: hidden;
+  display: block;
+}
+
+.thali-bowl--active {
+  border-color: var(--color-gold);
+  box-shadow:
+    0 14px 28px rgba(20, 6, 15, 0.42),
+    0 0 0 4px rgba(242, 179, 61, 0.28);
+}
+
+.thali-bowl__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Bottom ingredients callout */
+.hero-callout__desc {
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 10px;
+}
+
+.hero-ingredients {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-ingredients__label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-gold);
+}
+
+.hero-ingredients__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hero-ingredients__chip {
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+@media (min-width: 960px) {
+  .hero {
+    padding-block: 52px 64px;
+  }
+
+  .hero__layout {
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 56px;
+  }
+
+  .thali-plate {
+    width: 420px;
+  }
+}

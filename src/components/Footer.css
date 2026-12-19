@@ -1,0 +1,38 @@
+.footer {
+  background-color: var(--color-plum);
+  color: rgba(255, 255, 255, 0.88);
+  padding-block: 26px;
+}
+
+.footer :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.footer__copy {
+  font-size: 0.92rem;
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer__link {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.16s ease;
+}
+
+.footer__link:hover {
+  color: var(--color-white);
+}
+

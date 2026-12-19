@@ -1,0 +1,36 @@
+.not-found {
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+}
+
+.not-found__inner {
+  text-align: center;
+  max-width: 520px;
+}
+
+.not-found__code {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-soft-bg);
+  color: var(--color-plum);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+
+.not-found__text {
+  margin-top: 12px;
+  color: var(--color-text-muted);
+}
+
+.not-found__actions {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+

@@ -1,0 +1,129 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-plum);
+  color: var(--color-plum);
+  border-bottom: 1px solid rgba(245, 235, 221, 0.08);
+  padding-block: 8px;
+}
+
+.navbar :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+.navbar__inner {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-cream);
+  border: 1px solid rgba(217, 165, 47, 0.55);
+  box-shadow: 0 8px 20px rgba(18, 14, 19, 0.18);
+  padding-inline: 6px 10px;
+}
+
+.navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding-block: 4px;
+}
+
+.navbar__desktop {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar__link {
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-plum);
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.navbar__link:hover {
+  color: var(--color-plum-dark);
+  background-color: rgba(91, 42, 92, 0.1);
+}
+
+.navbar__link--active {
+  background-color: var(--color-gold);
+  color: var(--color-text);
+}
+
+.navbar__link--active:hover {
+  background-color: var(--color-gold-hover);
+  color: var(--color-text);
+}
+
+/* Mobile menu toggle */
+.navbar__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(53, 16, 42, 0.18);
+  background-color: var(--color-plum);
+  color: var(--color-cream);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar__toggle-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 14px;
+}
+
+.navbar__toggle-bars span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: currentColor;
+  border-radius: 2px;
+}
+
+.navbar__drawer {
+  background-color: var(--color-plum-dark);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: 12px 16px;
+}
+
+.navbar__drawer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.navbar__drawer-link {
+  padding: 11px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.navbar__drawer-link--active {
+  background-color: var(--color-gold);
+  color: var(--color-text);
+}
+
+@media (min-width: 768px) {
+  .navbar__desktop {
+    display: flex;
+  }
+
+  .navbar__toggle,
+  .navbar__drawer {
+    display: none;
+  }
+}
+

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <rect width="320" height="320" rx="160" fill="#3F7A55" />
+  <circle cx="160" cy="160" r="142" stroke="#FAF8F5" stroke-width="6" stroke-opacity="0.35" />
+  <rect x="102" y="106" width="44" height="38" rx="9" transform="rotate(-10 102 106)" fill="#FAF5EA" />
+  <rect x="168" y="114" width="44" height="38" rx="9" transform="rotate(14 168 114)" fill="#FAF5EA" />
+  <rect x="130" y="168" width="48" height="40" rx="9" transform="rotate(4 130 168)" fill="#FAF5EA" />
+  <path d="M114 156c24-12 68-8 92 8" stroke="#FAF8F5" stroke-width="4" stroke-linecap="round" stroke-opacity="0.65" />
+  <text x="160" y="274" text-anchor="middle" font-family="Figtree, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Sample · dish-palak-paneer</text>
+</svg>

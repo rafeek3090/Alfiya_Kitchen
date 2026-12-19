@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <rect width="320" height="320" rx="160" fill="#4A1736" />
+  <circle cx="160" cy="160" r="142" stroke="#F2B33D" stroke-width="6" stroke-opacity="0.45" />
+  <circle cx="160" cy="158" r="78" fill="#FAF5EA" />
+  <circle cx="140" cy="146" r="8" fill="#3F7A55" />
+  <circle cx="180" cy="152" r="7" fill="#F2B33D" />
+  <circle cx="158" cy="178" r="7" fill="#D4493A" />
+  <text x="160" y="274" text-anchor="middle" font-family="Figtree, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Sample · dish-kheer</text>
+</svg>
