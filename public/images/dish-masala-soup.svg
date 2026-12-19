@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
-  <rect width="320" height="320" rx="160" fill="#D4493A" />
-  <circle cx="160" cy="160" r="142" stroke="#FAF8F5" stroke-width="6" stroke-opacity="0.35" />
-  <circle cx="160" cy="156" r="78" fill="#B63628" stroke="#FAF8F5" stroke-width="4" />
-  <path d="M126 144c22-14 48-10 66 8" stroke="#FAF8F5" stroke-width="5" stroke-linecap="round" />
-  <circle cx="150" cy="176" r="5" fill="#F2B33D" />
-  <circle cx="176" cy="168" r="6" fill="#3F7A55" />
-  <text x="160" y="274" text-anchor="middle" font-family="Figtree, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Sample · dish-masala-soup</text>
-</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
-  <rect width="640" height="480" rx="24" fill="#F6F1F4" />
-  <rect x="20" y="20" width="600" height="440" rx="18" stroke="#CBBBC5" stroke-width="2" stroke-dasharray="8 8" />
-  <circle cx="320" cy="196" r="72" fill="#D4493A" />
-  <path d="M296 156h48l-8 80h-32l-8-80Z" fill="#F2B33D" />
-  <circle cx="320" cy="176" r="7" fill="#3F7A55" />
-  <text x="320" y="318" text-anchor="middle" font-family="Figtree, sans-serif" font-size="18" font-weight="700" fill="#4A1736">Photo placeholder · Mango lassi</text>
-  <text x="320" y="346" text-anchor="middle" font-family="Figtree, sans-serif" font-size="14" fill="#66545E">File: /public/images/drink-mango-lassi.svg</text>
-</svg>
