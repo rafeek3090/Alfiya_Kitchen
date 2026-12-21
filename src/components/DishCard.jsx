@@ -1,16 +1,11 @@
+
 import { useState } from 'react';
 import { restaurantInfo } from '../data/restaurant';
 import './DishCard.css';
 
-const accentClassMap = {
-  red: 'dish-card__marker--red',
-  gold: 'dish-card__marker--gold',
-  green: 'dish-card__marker--green',
-};
-
 export default function DishCard({ dish }) {
   const [selectedSizeIndex, setSelectedSizeIndex] = useState(0);
-  const markerClass = accentClassMap[dish.accent] || 'dish-card__marker--gold';
+
   const dietaryLabel = dish.dietary === 'non-veg' ? 'Non-veg' : 'Veg';
   const sizes = dish.sizes || [];
   const selectedSize = sizes[selectedSizeIndex];
@@ -20,21 +15,33 @@ export default function DishCard({ dish }) {
 
   return (
     <article className={`dish-card${isMainHighlight ? ' dish-card--main-highlight' : ''}`}>
-      <div className={`dish-card__marker ${markerClass}`} aria-hidden="true" />
+      {dish.image ? (
+        <div className="dish-card__marker">
+          <img
+            src={dish.image}
+            alt={dish.name}
+            loading="lazy"
+          />
+        </div>
+      ) : (
+        <div className="dish-card__marker dish-card__marker--gold" aria-hidden="true" />
+      )}
 
       <div className="dish-card__body">
         <div className="dish-card__header">
           <h3 className="dish-card__title">{dish.name}</h3>
+
           {isMainHighlight && (
             <span className="dish-card__highlight">House favourite</span>
           )}
-          <span
-            className={`dish-card__dietary dish-card__dietary--${dish.dietary}`}
-          >
+
+          <span className={`dish-card__dietary dish-card__dietary--${dish.dietary}`}>
             {dietaryLabel}
           </span>
         </div>
+
         <p className="dish-card__desc">{dish.description}</p>
+
         {sizes.length > 0 && (
           <div className="dish-card__sizes" role="group" aria-label={`Choose size for ${dish.name}`}>
             {sizes.map((size, index) => (
@@ -59,4 +66,3 @@ export default function DishCard({ dish }) {
     </article>
   );
 }
-

@@ -175,15 +175,6 @@ export default function MenuBook({ selectedQuantities, onAddDish }) {
                               <p className="book-dish__desc">
                                 {dish.description} · {dish.spiceLabel}
                               </p>
-                              {onAddDish && (
-                                <button
-                                  type="button"
-                                  className="book-dish__add"
-                                  onClick={() => onAddDish(dish.id)}
-                                >
-                                  {qty > 0 ? `On plate (${qty}) +` : '+ Add'}
-                                </button>
-                              )}
                             </div>
                           </li>
                         );

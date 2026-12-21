@@ -130,3 +130,20 @@
   padding-top: 2px;
 }
 
+/* dish card adjustments */
+
+.dish-card__marker {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.dish-card__marker img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

@@ -26,10 +26,7 @@ export default function ContactPage() {
           <VisitInfo showMapLink={true} />
 
           <div className="contact-note">
-            <p className="contact-note__text">
-              Hours, address, phone number, and map link can all be updated from{' '}
-              <code>src/data/restaurant.js</code>.
-            </p>
+            
             <Link to="/menu" className="btn btn--gold">
               Browse the menu
             </Link>

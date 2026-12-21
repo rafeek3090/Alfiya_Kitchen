@@ -305,19 +305,6 @@ export default function TableBooking({
                   </a>{' '}
                   or add a quick sample below:
                 </p>
-                <div className="booking-dishes__quick">
-                  {menuItems.slice(0, 3).map((dish) => (
-                    <button
-                      key={dish.id}
-                      type="button"
-                      className="booking-quick-btn"
-                      onClick={() => onAddDish(dish.id)}
-                    >
-                      + {dish.name} ({restaurantInfo.currency}
-                      {dish.price})
-                    </button>
-                  ))}
-                </div>
               </div>
             ) : (
               <>

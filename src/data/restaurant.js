@@ -1,10 +1,3 @@
-/**
- * Alfiya Kitchen — Single source of truth for restaurant details, dishes,
- * events/specials, gallery placeholders, and contact details.
- *
- * Edit this file to update dishes, prices, spice levels, ingredients,
- * WhatsApp booking number, or photos without touching any React components.
- */
 
 export const restaurantInfo = {
   name: 'Alfiya Kitchen',
@@ -15,14 +8,13 @@ export const restaurantInfo = {
 };
 
 export const visitDetails = {
-  // Replace 'To be added' with your real address, phone, and map link when ready.
   hours: 'Monday-Saturday: 3:00 PM - 12:00 AM | Sunday: Closed',
   address: 'Near Anthan Palli, Kavaratti',
   phone: '+91 999999999',
-  mapUrl: '', // Example: 'https://maps.google.com/?q=Alfiya+Kitchen'
-  mapStatusLabel: 'To be added',
+  mapUrl: 'https://www.google.com/maps/place/Alfiya+kitchen/@10.5615898,72.6322529,15.81z/data=!4m15!1m8!3m7!1s0x3b9e4bfc6f43d0f1:0x492ac8e938bfaa8c!2sKavaratti,+Lakshadweep!3b1!8m2!3d10.5593204!4d72.6358134!16zL20vMDR6OTVq!3m5!1s0x3b9e4b00785ef5cb:0x455565912477a72a!8m2!3d10.5657877!4d72.6359799!16s%2Fg%2F11y3yq87ln?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
+  mapStatusLabel: 'View on Google Maps',
   // Set digits with country code (e.g. '919876543210') to enable WhatsApp table booking requests.
-  whatsappNumber: '',
+  whatsappNumber: '918547323772',
 };
 
 export const menuNotice =
@@ -30,23 +22,7 @@ export const menuNotice =
 
 export const menuCategories = [ 'Mains', 'Chicken Items', 'Alfaham', 'Shawarma', 'Drinks' , 'Falooda', 'Shakes', 'Shakes Ice Cream'];
 
-/**
- * Each dish supports:
- * - id: unique string
- * - category: 'Starters' | 'Mains' | 'Desserts' | 'Drinks'
- * - name: dish title
- * - description: short description
- * - price: number (displayed with restaurantInfo.currency, e.g. ₹220)
- * - dietary: 'veg' | 'non-veg'
- * - accent: 'red' | 'gold' | 'green'
- * - spiceLevel: 0 | 1 | 2 | 3
- * - spiceLabel: readable spice label
- * - ingredients: array of key ingredients
- * - image: path inside /public/images/ (drop in real photos using the same filename)
- * - heroFeatured: boolean (dishes featured on the rotating Hero thali)
- * - popular: boolean
- * - isSample: boolean
- */
+
 export const menuItems = [
 
   // Mains
@@ -749,27 +725,27 @@ export const storyContent = {
 export const galleryPhotos = [
   {
     id: 'dining',
-    src: '/images/gallery-dining.svg',
+    src: '/images/gallery-dining.png',
     alt: 'Photo placeholder for Alfiya Kitchen table setting and dining room',
-    caption: 'Photo placeholder · Table setting & dining space',
+    caption: 'Table setting & dining room',
   },
   {
     id: 'spices',
-    src: '/images/gallery-spices.svg',
+    src: '/images/gallery-spices.png',
     alt: 'Photo placeholder for toasted whole spices and fresh herbs',
-    caption: 'Photo placeholder · Whole spices & fresh herbs',
+    caption: 'Whole spices & fresh herbs',
   },
   {
     id: 'thali',
-    src: '/images/gallery-thali.svg',
+    src: '/images/gallery-thali.png',
     alt: 'Photo placeholder for shared platter served warm',
-    caption: 'Photo placeholder · Platter served warm',
+    caption: 'Platter served warm',
   },
   {
     id: 'chai',
-    src: '/images/gallery-chai.svg',
-    alt: 'Photo placeholder for freshly brewed masala chai',
-    caption: 'Photo placeholder · Freshly brewed masala chai',
+    src: '/images/gallery-chai.png',
+    alt: 'Photo placeholder for freshly brewed Drinks',
+    caption: 'Freshly brewed Drinks',
   },
 ];
 
